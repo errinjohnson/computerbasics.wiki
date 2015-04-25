@@ -1,6 +1,7 @@
 #Create environment modules
 ##"Everything is an environment!"
 ##Snap Shots
+<p>Creating coherence between objects' and its environment</p>
 
 ###Creating Class Modules based on Communities interests, Skill Sets and Culture:
 
