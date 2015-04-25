@@ -2,6 +2,8 @@
 <h2>Software Modules</h2>
 
 <ul>
+     <li>Operating Systems:  <p>Ideas here: </p>
+    </li>
     <li>Email:  <p>Ideas here: </p>
     </li>
     <li>Word | Docs:  <p>Ideas here: </p>
