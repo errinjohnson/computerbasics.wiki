@@ -1,3 +1,7 @@
+#Create environment modules
+##"Everything is an environment!"
+##Snap Shots
+
 ###Creating Class Modules based on Communities interests, Skill Sets and Culture:
 
 ###Extract and Analyze Database Object Dependencies:
